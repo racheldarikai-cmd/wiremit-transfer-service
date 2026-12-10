@@ -22,25 +22,22 @@ A PHP REST API for managing customer money transfers.
 
 ## Project Structure
 
-text
-wiremit-transfer-service/
-│
-├── api/
-│   ├── db.php
-│   └── index.php
-│
-├── database/
-│   ├── schema.sql
-│   ├── seed.sql
-│   └── queries.sql
-│
-├── tests/
-│   └── api_test.php
-│
-├── fee_calculator.php
-├── fee_calculator_test.php
-├── Dockerfile
-├── docker-compose.yml
-├── .env.example
-├── .gitignore
-└── README.md
+- **api/**
+  - db.php
+  - index.php
+- **database/**
+  - schema.sql
+  - seed.sql
+  - queries.sql
+- **tests/**
+  - api_test.php
+  - fee_test.php
+- **.github/workflows/**
+  - ci.yml
+- fee_calculator.php
+- fee_calculator_test.php
+- Dockerfile
+- docker-compose.yml
+- .env.example
+- .gitignore
+- README.md
